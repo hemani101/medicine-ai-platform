@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medicine AI Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Portfolio Demo</p>
+    <h1>Medicine AI Platform</h1>
+    <p>Search medicine information, warnings, side effects, and possible alternatives using structured JSON data.</p>
+    <div class="search-row">
+      <input id="searchInput" type="search" placeholder="Search paracetamol, allergy, fever..." />
+      <select id="categoryFilter">
+        <option value="all">All categories</option>
+        <option value="Pain Relief">Pain Relief</option>
+        <option value="Allergy">Allergy</option>
+        <option value="Cold & Flu">Cold & Flu</option>
+        <option value="Stomach">Stomach</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice">
+      <strong>Disclaimer:</strong> This is a demo project only and is not medical advice. Always consult a doctor or pharmacist.
+    </section>
+
+    <section class="results-info">
+      <h2 id="resultsTitle">Medicine Results</h2>
+      <button id="showFavouritesBtn">Show Favourites</button>
+    </section>
+
+    <section id="medicineGrid" class="medicine-grid"></section>
+  </main>
+
+  <script src="data/medicines.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
